@@ -1,0 +1,13 @@
+# Feature checklist
+- [x] Books: add, edit, delete, archive; all requested fields; cover upload; duplicate warning
+- [x] Six reading statuses, re-reading history
+- [x] Custom shelves (these serve as collections), tags, categories
+- [x] Sessions with pages and minutes, timer, streaks, calendar, history, daily and weekly totals
+- [x] Notes and quotes: linked or independent, favorites, page references, tags, search, basic Markdown
+- [x] Goals: daily, weekly, monthly, annual, dated challenges; books, pages, minutes, days
+- [x] Dashboard and annual statistics
+- [x] Search, filters, sorting; bookshelf, cover and list views
+- [x] JSON backup and restore (merge or replace, undo), CSV export, reminders, health check, persistent storage request
+- [x] PWA: manifest, icons, offline, update prompt
+- [x] English and Arabic, RTL and LTR, dark and light
+- [ ] CSV import (not built)

@@ -1,0 +1,10 @@
+@media (min-width: 52rem) {
+  #nav { inset-block: 0; inset-inline: 0 auto; width: 12.5rem; flex-direction: column; border: 0; border-inline-end: 6px solid var(--plank-edge); padding-top: 1.5rem; }
+  #nav a { flex: none; flex-direction: row; gap: .75rem; font-size: 1rem; padding: .6rem 1.25rem; min-height: 48px; }
+  #nav a[aria-current] { box-shadow: none; background: var(--raised); }
+  #nav .nav-shelves, #nav .nav-goals, #nav .nav-stats, #nav .nav-settings { display: flex; }
+  #nav .nav-more { display: none; }
+  main { margin-inline-start: 12.5rem; padding: 2rem 2.5rem; max-width: 76rem; }
+  #toasts { bottom: 1rem; }
+}
+@media (max-width: 30rem) { .toolbar input[type=search] { flex-basis: 100%; } .toolbar select { flex: 1 1 45%; min-width: 0; } .bookcase { padding: 0 .35rem; } }

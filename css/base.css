@@ -1,0 +1,14 @@
+@font-face { font-family: Lora; src: url(../assets/fonts/lora.woff) format('woff'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Lora; src: url(../assets/fonts/lora-italic.woff) format('woff'); font-weight: 400 700; font-style: italic; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.6 Lora, 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', serif; color: var(--text); background: var(--bg) radial-gradient(ellipse 90% 55% at 50% -10%, rgb(255 184 92 / .16), transparent) fixed; min-height: 100vh; }
+h1, h2, h3, h4 { line-height: 1.3; margin: 0 0 .5rem; }
+h1 { font-size: 1.75rem; font-weight: 600; } h2 { font-size: 1.25rem; } h3 { font-size: 1.05rem; }
+p { margin: 0 0 .6rem; } a { color: var(--brass); }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
+main:focus { outline: none; }
+.muted, small { color: var(--muted); font-size: .875rem; }
+.prose, .md { white-space: pre-wrap; max-width: 70ch; overflow-wrap: anywhere; } .md { white-space: normal; }
+.md blockquote { margin: 0; padding-inline-start: 1rem; border-inline-start: 3px solid var(--brass); }
+h1, h2, h3, p, dd, li { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
